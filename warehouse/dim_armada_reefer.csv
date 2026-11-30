@@ -1,0 +1,4 @@
+id_armada,kode_armada,koridor_rute,jenis_muatan,batas_suhu_maks_c
+1,RFC-01,Bandung - Majalengka,Daging Beku,-18.0
+2,RFC-02,Majalengka - Cirebon,Produk Olahan Susu,4.0
+3,RFC-03,Bandung - Cirebon,Vaksin & Farmasi,8.0
